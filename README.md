@@ -22,7 +22,7 @@ Sou QA Software Engineer há 5 anos e atualmente atuo em Plataformas de Negocia�
 
 Ao longo da minha trajetória, construí uma carreira diversificada em diferentes setores e ecossistemas, como Salesforce, produtos AI-First, Automotivo, Telecom e Bancário.
 
-Tenho me dedicado intensamente ao estudo de IA, com foco em aprimorar estratégias para negócios, produtos de IA.
+Tenho me dedicado intensamente ao estudo de IA, com foco em aprimorar estratégias para negócios e produtos.
 
 Sou uma profissional orientada ao impacto no negócio e tenho forte pensamento analítico. Busco garantir que as equipes com as quais trabalho compreendam o "porquê" por trás do que constroem. Recebi reconhecimento da alta liderança do Agile CoE da América Latina pela colaboração ativa com os times e pela busca constante das melhores práticas de trabalho em equipe e de atendimento ao cliente.
 
