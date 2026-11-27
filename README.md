@@ -18,9 +18,16 @@ Welcome! <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" w
 
 
 ### **Stacks:**
-QA Engineer há 5 anos, com foco em testes funcionais, API, mobile, integração, componentes, performance, regressão e cobertura E2E em sistemas de produção, sempre priorizando a melhor experiência para o usuário. Tenho expertise em gerenciamento de testes, riscos e experiência na definição de estratégias para implementação e evolução de processos de qualidade, automação, fluxos de trabalho com agentes de IA e engenharia moderna de software.
- 
-Sou reconhecida por minha comunicação, proatividade e curiosidade genuína pelos clientes e produtos. Já recebi reconhecimentos da alta liderança de Agile COE da América Latina por colaborar ativamente com os times e por buscar constantemente as melhores práticas de trabalho em equipe e atendimento ao cliente.
+Sou QA Software Engineer há 5 anos e atualmente atuo em Plataformas de Negociação Comercial e Dados com Inteligência Analítica, nas frentes de Gestão de Receita, Trade e Verbas Comerciais. Contribuo para a construção de sistemas que ajudam as equipes a tomar decisões melhores.
+
+Ao longo da minha trajetória, construí uma carreira diversificada em diferentes setores e ecossistemas, como Salesforce, produtos AI-First, Automotivo, Telecom e Bancário.
+
+Tenho me dedicado intensamente ao estudo de IA, com foco em aprimorar estratégias para negócios, produtos de IA.
+
+Sou uma profissional orientada ao impacto no negócio e tenho forte pensamento analítico. Busco garantir que as equipes com as quais trabalho compreendam o "porquê" por trás do que constroem. Recebi reconhecimento da alta liderança do Agile CoE da América Latina pela colaboração ativa com os times e pela busca constante das melhores práticas de trabalho em equipe e de atendimento ao cliente.
+
+Tenho expertise em testes funcionais, de API, mobile, de integração, de componentes, de performance e de regressão, além de cobertura E2E em sistemas em produção, sempre priorizando a melhor experiência para o usuário. Também possuo experiência em gestão de testes e de riscos e na definição de estratégias para implementar e evoluir processos de qualidade, automação, fluxos de trabalho com agentes de IA e práticas modernas de engenharia de software.
+
 
 Certificações Internacionais:
 - Teste de Software
@@ -28,10 +35,3 @@ Certificações Internacionais:
 
 Pós:
 - Engenharia de IA aplicada 
-
-Áreas recentes de especialização:
-- Estratégia para Produtos de IA
-- Teste de Agentes de IA
-- Estratégia para Produtos de IA
-- RAG
-- LLM
