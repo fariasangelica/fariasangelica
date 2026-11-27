@@ -18,7 +18,7 @@ Welcome! <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" w
 
 
 ### **Stacks:**
-Sou QA Software Engineer há 5 anos e atualmente atuo em Plataformas de Negociação Comercial e Dados com Inteligência Analítica, nas frentes de Gestão de Receita, Trade e Verbas Comerciais. Contribuo para a construção de sistemas que ajudam as equipes a tomar decisões melhores.
+Sou QA Software Engineer há 5 anos e atualmente atuo em Plataformas de Negociação Comercial e Dados com Inteligência Analítica, Gestão de Receita, Trade e Verbas Comerciais. Contribuo para a construção de sistemas que ajudam as equipes a tomar decisões melhores.
 
 Ao longo da minha trajetória, construí uma carreira diversificada em diferentes setores e ecossistemas, como Salesforce, produtos AI-First, Automotivo, Telecom e Bancário.
 
